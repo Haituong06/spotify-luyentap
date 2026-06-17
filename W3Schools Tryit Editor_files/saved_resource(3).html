@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- saved from url=(0090)https://srv.flashb.id/sf/1.1/37dc2490-e69a-50b6-b814-d999fdbee40b/render.html?m=true&csa=1 -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="ROBOTS" content="NOINDEX">
+    <meta name="ROBOTS" content="NOFOLLOW">
+    <meta name="ROBOTS" content="NOARCHIVE">
+    <meta name="ROBOTS" content="NOSNIPPET">
+    <meta name="ROBOTS" content="NOODP ">
+    <script>
+    (function() {
+        /**
+         * Neutralizes AudioContext constructors on a given window.
+         * @param {Window} win The target window.
+         */
+        var neutralizeAudio = function(win, iframe = false) {
+            try {
+                if (!win) return;
+
+                var noOp = function() { 
+                    console.log("AudioContext creation attempt blocked."+(iframe ? ' inside iframe':''));
+                    return null; 
+                };
+
+                // Override standard and prefixed APIs (webkit for Safari)
+                win.AudioContext = noOp;
+                win.webkitAudioContext = noOp;
+                win.OfflineAudioContext = noOp;
+                win.webkitOfflineAudioContext = noOp;
+                
+                // Optional: Also block the __pm_glbl global script if necessary
+                Object.defineProperty(win, '__pm_glbl', {
+                    set: function(val) { console.log("__pm_glbl write attempt blocked"+(iframe ? ' inside iframe':'')); },
+                    get: function() { return {}; },
+                    configurable: true // Important to be able to redefine it
+                });
+            } catch (e) {
+                // Silent for cross-origin iframes where access is denied
+            }
+        };
+
+        /**
+         * Processes an iframe element, waiting for it to load if necessary.
+         * @param {HTMLIFrameElement} iframe The iframe to process.
+         */
+        var processIframe = function(iframe) {
+            // The iframe may already be loaded, especially if it's empty (about:blank)
+            neutralizeAudio(iframe.contentWindow, true);
+            // Add a load listener to be sure to run it after the content has loaded
+            iframe.addEventListener('load', function() {
+                neutralizeAudio(iframe.contentWindow, true);
+            });
+        };
+
+        // Neutralize the main window immediately
+        neutralizeAudio(window);
+
+        var setupObservers = function() {
+            // Process iframes already present in the document
+            var existingIframes = document.getElementsByTagName('iframe');
+            for (var i = 0; i < existingIframes.length; i++) {
+                processIframe(existingIframes[i]);
+            }
+
+            // Observe the document to detect the addition of new iframes
+            if ('MutationObserver' in window) {
+                var observer = new MutationObserver(function(mutations) {
+                    mutations.forEach(function(mutation) {
+                        mutation.addedNodes.forEach(function(node) {
+                            // If the added node is an iframe
+                            if (node.tagName === 'IFRAME') {
+                                processIframe(node);
+                            }
+                            // If the node contains iframes
+                            else if (node.nodeType === 1 && node.querySelectorAll) {
+                                var childIframes = node.querySelectorAll('iframe');
+                                for (var j = 0; j < childIframes.length; j++) {
+                                    processIframe(childIframes[j]);
+                                }
+                            }
+                        });
+                    });
+                });
+
+                // Start observing the body
+                if (document.body) {
+                    observer.observe(document.body, {
+                        childList: true,
+                        subtree: true
+                    });
+                }
+            }
+        };
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', setupObservers);
+        } else {
+          setupObservers();
+        }
+    })();
+    </script>
+    
+    <!--<base target="_top">--><base href="." target="_top">
+    <script type="text/javascript">
+      window.onerror = function (e) { return true };
+      window.adSize = {width: 300, height: 600};
+    </script>
+    <style type="text/css">
+        html, body {
+            height: 100%;
+            min-height: 100% !important;
+            background-color: transparent;
+        }
+    </style>
+    <script src="./sf_1_5_1_m.js.tải xuống"></script>
+
+    
+</head>
+<body id="sf_body" marginwidth="0" marginheight="0">
+    <div id="beacon_1-06cf31f9-f954-4511-addc-bc08ecdd9f70" style="position: absolute; left: 0px; top: 0px; visibility: hidden;">
+<img width="0" height="0" src="./tpd">
+</div>
+<iframe id="3157ae37" name="3157ae37" src="./afr.html" framespacing="0" frameborder="no" scrolling="no" width="300" height="600"></iframe>
+
+    
+    <script> 
+    const iframes = document.querySelectorAll('iframe');
+    for (let i = 0; i < iframes.length; i++) {
+      const iframe = iframes[i];
+      if (parseInt(iframe.width, 10)  >300 || parseInt(iframe.height, 10)  >600) {
+        iframe.style.width = "300px";
+        iframe.style.height = "600px";
+      }
+    }
+    </script>
+
+</body></html>

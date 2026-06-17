@@ -1,0 +1,28 @@
+.container .row .col-lg-3:hover{
+    transform: scale(1.05);
+    border: 1px solid rgb(51, 51, 51);
+    background-color: rgb(47, 47, 47);
+}
+
+.container .row .col-lg-3{
+    transition: 0.1s;
+    width: 200px;
+    margin: 10px;
+    padding-top: 5px;
+}
+.rounded-1{
+    width: 100%;
+}
+
+.col-lg-2 a{
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    color: gray;
+    text-decoration: none;
+}
+
+.col-lg-2 a:hover{
+   text-decoration: underline rgb(162, 162, 162);
+  
+}

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black">
+    <header>
+        <div class="container-fluid d-flex justify-content-between pt-2 fs-5 align-items-center bg-black"
+            style="position: fixed;top: 0px;z-index: 1000;">
+            <div class="d-flex justify-content-start">
+                <a href="#" class=""><i class="fa-brands fa-spotify fs-2 m-2 rounded-5"
+                        style="color: aliceblue;"></i></a>
+                <a href="#"><i class="fa-solid fa-house fs-2 m-2 " style="color: aliceblue;"></i></a>
+                <input type="search" name="" id="" class=" fs-6 rounded-5 m-2 text-light"
+                    style="background-color: rgb(49, 46, 46);width: 450px;padding:8px; "
+                    placeholder="Bạn muốn phát nội dung gì?">
+            </div>
+
+            <div style="font-size: 15px;font-weight: bold;">
+                <a href="" class="text-decoration-none text-light m-1  " style="cursor: pointer;"
+                    onclick="alert('Donate đi mới cho vào!!')">Premium</a>
+                <a href="" class="text-decoration-none text-light m-1  " style="cursor: pointer;"
+                    onclick="alert('Đang update thêm, chờ xíu nha :>>')">Hỗ trợ</a>
+                <a href="" class="text-decoration-none text-light m-1 me-5 " style="cursor: pointer;"
+                    onclick="alert('Đang update thêm, chờ xíu nha :>>')">Tải xuống</a>
+                <a href="" class="text-decoration-none text-light m-1 " style="cursor: pointer;"
+                    onclick="alert('Đang update thêm, chờ xíu nha :>>')">Cài đặt Ứng dụng</a>
+                <a href="dangky.html" class="text-decoration-none text-light m-1 " style="cursor: pointer;">Đăng ký</a>
+                <a href="dangnhap.html" class="btn btn-default bg-light m-1 rounded-5 fw-bold fs-6"
+                    style="cursor: pointer;">Đăng nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-fluid mt-10" style="position: relative;z-index: 999;padding: 30px;">
+            <div class="row">
+                <div class="col-lg-3 ">
+                    <div class="card text-light"
+                        style="background-color: rgb(20, 18, 18);position: fixed;top: 60px;left: 0;">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5>Thư viện</h5>
+                                <h5 class="me-2 rounded-5  p-2 "
+                                    style="font-size: 15px;background-color: rgb(67, 67, 67);cursor: pointer;"><i
+                                        class="fa-solid fa-plus me-2" style="color: rgb(240, 240, 241);"></i>Tạo</h5>
+                            </div>
+                            <div class="card lh-2 mt-4 p-2 fs-7 text-light fw-bold"
+                                style="background-color: rgb(30, 29, 29);font-size: 13.5px;">
+                                <p>Tạo danh phát đầu tiên của bạn</p>
+                                <p>Rất dễ!Chúng tôi sẽ giúp bạn</p>
+                                <button class="rounded-5 p-2 w-50 fw-bold fs-7" style="font-size: 13.5px;">Tạo danh sách
+                                    phát</button>
+                            </div>
+                            <div class="card lh-2 mt-4 p-2  text-light fw-bold"
+                                style="background-color: rgb(30, 29, 29);font-size: 13.5px;">
+                                <p>Hãy cùng tìm và theo dõi một số podcast</p>
+                                <p>Chúng tôi sẽ cập nhật cho bạn thông tin về các tập mới</p>
+                                <button class="rounded-5 p-2 w-50 fw-bold fs-7" style="font-size: 13.5px;">Duyệt xem
+                                    podcsat</button>
+                            </div>
+                            <div class="  lh-6   p-2  text-start" style="font-size: 11px;line-height:30px;">
+                                <table style="width: auto;">
+                                    <tr>
+                                        <td>Pháp lý</td>
+                                        <td class="ps-1">Trung tâm an toàn và quyền riêng tư</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Chính sách quyền riêng tư</td>
+                                        <td class="ps-3">Cookie</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Giới thiệu Quảng cáo</td>
+                                        <td class="ps-3">Hỗ trợ tiếp cận</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Cookie</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9 " style="background-color: rgb(18, 19, 19);z-index: 999;">
+                    <div class="d-flex container-fluid mt-5 ms-2 justify-content-between text-light">
+                        <p class="fs-5 fw-bold ">Những bài hát thịnh hành</p>
+                        <p class="me-3">Hiện tất cả</p>
+                    </div>
+
+                    <div class="container text-light">
+                        <div class="row">
+                            <div class="col-lg-3">
+                                <img src="img/CONDTCtoi.jpg" class="rounded-1" alt="">
+                                <h5 class="text-capitalize mt-2">Cảm ơn người đã thức cùng tôi</h5>
+                                <p>Phùng Khánh Linh</p>
+                            </div>
+                            <div class="col-lg-3">
+                                <img src="img/0buog.jpg" class="rounded-1" alt="">
+                                <h5 class="text-capitalize mt-2">Không Buông</h5>
+                                <p>Hngle,Ari</p>
+                            </div>
+                            <div class="col-lg-3">
+                                <img src="img/TLCNhau.jpg" class="rounded-1" alt="">
+                                <h5 class="text-capitalize mt-2">Từng là của nhau</h5>
+                                <p>Bảo Anh,Táo</p>
+                            </div>
+                            <div class="col-lg-3">
+                                <img src="img/dchongkong.jpg" class="rounded-1" alt="">
+                                <h5 class="text-capitalize mt-2">dạo bước hongKong 1999</h5>
+                                <p>Bruce</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex container-fluid mt-5 ms-2 justify-content-between text-light">
+                        <p class="fs-5 fw-bold ">Nghệ sĩ phổ biến</p>
+                        <p class="me-3">Hiện tất cả</p>
+                    </div>
+
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 text-light ">
+                                <img src="img/sontung.jpg" style="clip-path: circle(50%);margin-bottom: 11px;"
+                                    width="180px">
+                                <h5>Sơn Tùng M-TP</h5>
+                                <p>Nghệ sĩ</p>
+                            </div>
+                            <div class="col-lg-3 text-light">
+                                <img src="img/soobin.jpg" style="clip-path: circle(50%);margin-bottom: 11px;"
+                                    width="180px">
+                                <h5>SOOBIN</h5>
+                                <p>Nghệ sĩ</p>
+                            </div>
+                            <div class="col-lg-3 text-light">
+                                <img src="img/hth.jpg" style="clip-path: circle(50%);margin-bottom: 11px;"
+                                    width="180px">
+                                <h5>HIEUTHUHAI</h5>
+                                <p>Nghệ sĩ</p>
+                            </div>
+                            <div class="col-lg-3 text-light">
+                                <img src="img/dalab.jpg" style="clip-path: circle(45%);margin-bottom: 11px;"
+                                    width="180px">
+                                <h5>Da LAB</h5>
+                                <p>Nghệ sĩ</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex container-fluid mt-5 ms-2 justify-content-between text-light">
+                        <p class="fs-5 fw-bold ">Album và đĩa đơn nổi tiếng</p>
+                        <p class="me-3">Hiện tất cả</p>
+                    </div>
+
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 text-light fs-6 ">
+                                <img src="img/albumst.jpg" class="rounded-1 mb-2" alt="">
+                                <h5>m-tp M-TP</h5>
+                                <p>Sơn Tùng M-TP</p>
+                            </div>
+                            <div class="col-lg-3 text-light fs-6">
+                                <img src="img/albumhth.jpg" class="rounded-1 mb-2" alt="">
+                                <h5>Ai Cũng Phải Bắt Đầu Từ Đâu Đó</h5>
+                                <p>HIEUTHUHAI</p>
+                            </div>
+                            <div class="col-lg-3 text-light fs-6">
+                                <img src="img/albumdd.jpg" class="rounded-1 mb-2" alt="">
+                                <h5>Đánh Đổi</h5>
+                                <p>Obito,Shiki</p>
+                            </div>
+                            <div class="col-lg-3 text-light fs-6">
+                                <img src="img/albumbnl.jpg" class="rounded-1 mb-2" alt="">
+                                <h5>Bật Nó Lên</h5>
+                                <p>SOOBIN</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="container mt-5 pb-1 lh-1"
+                        style="border-top: 2px solid rgb(57, 56, 56);border-width: 70%;color: rgb(171, 165, 165);">
+                        <div class="row mt-5">
+                            <div class="col-lg-2 ">
+                                <p class="fw-bold text-light">Công ty</p>
+                                <a href="">Giới thiệu</a>
+                                <a href="">Việc làm</a>
+                                <a href="">For the Record</a>
+                            </div>
+                            <div class="col-lg-2">
+                                <p class="fw-bold text-light">Công đồng</p>
+                                <a href="">Dành cho các nghệ sĩ</a>
+                                <a href="">Nhà phát triển</a>
+                                <a href="">Quảng cáo</a>
+                                <a href="">Nhà đầu tư</a>
+                                <a href="">Nhà cung cấp</a>
+                            </div>
+                            <div class="col-lg-2">
+                                <p class="fw-bold text-light">Liên kết hữu ích</p>
+                                <a href="">Hỗ trợ</a>
+                                <a href="">Ứng dụng di động miễn phí</a>
+                                <a href="">Phổ biến theo quốc gia</a>
+                                <a href="">Thêm nhạc</a>
+                            </div>
+                            <div class="col-lg-2">
+                                <p class="fw-bold text-light">Các gói của Spotify</p>
+                                <a href="">Premium Individual</a>
+                                <a href="">Premium Student</a>
+                                <a href="">Spotify Free</a>
+                            </div>
+                            <div class="col-lg-4 d-flex justify-content-end">
+                                <p class=" p-2 rounded-5" style="height: 35px;background-color: rgb(67, 68, 68);"><i
+                                        class=" fa-brands fa-instagram   " style="color: rgb(250, 250, 255) ; "></i></p>
+                                <p class=" p-2 rounded-5 ms-3" style="height: 35px;background-color: rgb(67, 68, 68);">
+                                    <i class="fa-brands fa-twitter  " style="color: rgb(250, 250, 255) ; "></i>
+                                </p>
+                                <p class=" p-2 rounded-5 ms-3" style="height: 35px;background-color: rgb(67, 68, 68);">
+                                    <i class="fa-brands fa-facebook  " style="color: rgb(250, 250, 255) ; "></i>
+                                </p>
+                            </div>
+
+                            <div class="contaienr border-top pt-5 text-start">
+                                <p><i class="fa-sharp fa-regular fa-copyright"
+                                        style="color: rgb(250, 250, 255) ; height: 20px;"> </i>2026 Spotify Nguyễn Hải
+                                    Tường</p>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex text-light justify-content-between contaienr lh-1 p-2 "
+            style="background: linear-gradient(to right ,rgb(195, 43, 195), rgb(68, 68, 192));">
+            <div>
+                <p>Xem trước Spotify</p>
+                <p>Đăng ký để nghe không giới hạn các bài hát và podcast với quảng cáo không thường xuyên. Không cần thẻ
+                    tín
+                    dụng.
+                </p>
+            </div>
+            <div class="align-content-center me-4">
+                <button class=" p-3 rounded-5">Đăng ký miễn phí</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
